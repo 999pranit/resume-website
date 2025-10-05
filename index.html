@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name's Resume</title>
+
+  <!-- Google Font: Poppins for professional look -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* --------------------------
+       GENERAL STYLING
+    --------------------------- */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f8ff;
+      color: #222;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    h1, h2, h3 {
+      color: #0077ff;
+    }
+
+    a {
+      color: #0077ff;
+      text-decoration: none;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    /* --------------------------
+       NAVIGATION (3-line menu)
+    --------------------------- */
+    .menu-icon {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      font-size: 28px;
+      cursor: pointer;
+      z-index: 2000;
+      color: #0077ff;
+      background: transparent;
+      border: none;
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -250px;
+      width: 250px;
+      height: 100%;
+      background-color: #e6f0ff;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+      padding-top: 60px;
+      transition: left 0.3s ease;
+      z-index: 1500;
+    }
+
+    .sidebar.active {
+      left: 0;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 15px 25px;
+      color: #222;
+      font-weight: 500;
+    }
+
+    .sidebar a:hover {
+      background-color: #0077ff;
+      color: white;
+    }
+
+    /* --------------------------
+       DARK MODE STYLING
+    --------------------------- */
+    body.dark-mode {
+      background-color: #1c1c1c;
+      color: #ddd;
+    }
+
+    body.dark-mode h1, 
+    body.dark-mode h2, 
+    body.dark-mode h3 {
+      color: #66aaff;
+    }
+
+    body.dark-mode .sidebar {
+      background-color: #121212;
+    }
+
+    body.dark-mode .sidebar a {
+      color: #ddd;
+    }
+
+    /* Dark mode toggle button */
+    .dark-toggle {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #0077ff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .dark-toggle:hover {
+      background-color: #005fcc;
+    }
+
+    /* --------------------------
+       PAGE HEADING (NAME’S RESUME)
+    --------------------------- */
+    .main-heading {
+      text-align: center;
+      margin-top: 100px;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+      color: #0077ff;
+      font-weight: 700;
+    }
+
+    /* --------------------------
+       CONTACT SECTION
+    --------------------------- */
+    .contact-form input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .contact-form button {
+      background-color: #0077ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: #005fcc;
+    }
+
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .container {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- --------------------------
+        3 LINE MENU ICON
+  --------------------------- -->
+  <button class="menu-icon" onclick="toggleMenu()">☰</button>
+
+  <!-- --------------------------
+        DARK MODE TOGGLE BUTTON
+  --------------------------- -->
+  <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+
+  <!-- --------------------------
+        SIDEBAR MENU
+  --------------------------- -->
+  <div class="sidebar" id="sidebar">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- --------------------------
+        MAIN CONTENT
+  --------------------------- -->
+  <div class="container">
+
+    <!-- MAIN HEADING -->
+    <h1 class="main-heading">Pranit Nadella's Resume</h1>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p><strong>Profession:</strong> Student (Aspiring Chartered Accountant and currently purusing BBA(DBE))</p>
+      <p>
+        I am very passionate about corporate law, Financial reporting, Audit and Finance, I aspire to become an all rounder to be able to provide services to my clients</p>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Financial Reporting (with vast knowledge of AS and INDAS)</li>
+        <li>Audit & Assurance</li>
+        <li>Cost and Management Accounting</li>
+        <li>Regulatory and legal complicance with company law</li>
+        <li>Tax advisory</li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+      <h2>Education</h2>
+             <div>
+        <h3>The Deens Academy, whitefield</h3>
+        <p><em>Grade 12 CBSCE</em> — 2024 pass out</p>
+        <p>Scored 94% in Board exmas</p>
+      </div>
+      <div>
+        <h3>IIM Bangalore</h3>
+        <p><em>Bachelor of Business Administration (In digital business & entrepreneurship)</em> — 2024–2027</p>
+        <p>Trimester based program, currently in Year 1.</p>
+      </div>
+       <div>
+        <h3>Institute of Chartered Accountants</h3>
+        <p><em>Chartered Accountancy course)</em> </p>
+        <p>Cleared CA foundation in June 2024 currently appearing for CA Intermediate exams</p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div>
+        <h3>Muns & Competitions</h3>
+        <p>Attended over 10 Muns winning multiple accolades</p>
+          <p>2nd Place at Business fest in saint anne college</p>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="pranitn24@iimb.ac.in">pranitn24@iimb.ac.in</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/pranit-nadella-b401a132a/" target="_blank">linkedin.com/in/yourprofile</a></p>
+
+      <!-- Simplified contact form: only Name and Email -->
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <!-- --------------------------
+        JAVASCRIPT FOR INTERACTIVITY
+  --------------------------- -->
+  <script>
+    function toggleMenu() {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.toggle('active');
+    }
+
+    // Toggle dark mode
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+    }
+  </script>
+</body>
+</html>
